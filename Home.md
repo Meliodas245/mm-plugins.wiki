@@ -29,7 +29,7 @@ root:
         ..
         welcome.py
 ```
-## Plugin Installation
+# Plugin Installation
 ```
 ?plugin add Meliodas245/mm-plugins/<plugin name>
 ```
